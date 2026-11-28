@@ -1,0 +1,4 @@
+   Compiling rutarget_rtb_enterprise v1.0.0 (/mnt/samsung/RUST/rutarget)
+    Finished `release` profile [optimized] target(s) in 9.27s
+     Running `target/release/rutarget_server`
+[Warning] ClickHouse недоступен (network error: client error (Connect)). Логирование в БД отключено.

@@ -1,0 +1,27 @@
+[package]
+name = "rutarget_rtb_enterprise"
+version = "1.0.0"
+edition = "2021"
+
+[dependencies]
+actix-web = "4.9.0"
+base64 = "0.22.1"
+clickhouse = "0.13.1"
+dashmap = "6.1.0"
+dotenvy = "0.15.7"
+hmac = "0.12.1"
+reqwest = { version = "0.12.8", features = ["json"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10.8"
+smartcore = "0.3.2"
+tokio = { version = "1.40", features = ["full"] }
+uuid = { version = "1.10", features = ["v4"] }
+
+[[bin]]
+name = "rutarget_server"
+path = "src/main.rs"
+
+[[bin]]
+name = "rtb_benchmark"
+path = "src/bin/benchmark.rs"
